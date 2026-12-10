@@ -1,0 +1,469 @@
+<PARSED TEXT FOR PAGE: 1 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / FASE 01
+
+
+
+Dossier de producción audiovisual
+TRES CAPÍTULOS PILOTO / ENTREGA AL AGENTE DE PRODUCCIÓN
+7 de diciembre de 2026 · Versión 1.0 · Guiones aprobables para prueba, no videos producidos.
+Propósito
+Entregar al agente audiovisual toda la información narrativa y de dirección necesaria para producir tres pilotos de
+ficción vertical con IA. Mantener las historias y los diálogos originales; las decisiones de cámara, diseño, sonido y
+desglose son propuestas técnicas para materializarlos.
+Pilotos
+01 · La última cosecha Frutas antropomórficas · misterio y terror psicológico · 75 s.
+02 · Obsoletos Robots humanizados · ciencia ficción y drama social · 75 s.
+03 · La ley de las bestias Animales antropomórficos · drama empresarial y venganza · 75 s.
+Instrucciones comunes para el agente
+   Lienzo vertical 9:16 (1080 × 1920 como referencia). Sin narrador externo; voces en español latino. Mantener
+    rostros, acciones y subtítulos lejos de los controles de interfaz. No agregar logos ni introducciones.
+   Crear referencias maestras de cada personaje (frente, perfil, tres cuartos y espalda) y de cada escenario antes
+    de generar clips. Reutilizar identidad, proporciones, accesorios, luz y vestuario.
+   Cada plano debe describir sujetos, posición y mirada, acción visible, escala y cámara, iluminación y estado
+    inicial/final. Separar audio de imagen si el flujo lo exige. Usar una acción principal por clip; recortar a
+    segmentos estables.
+   En diálogos, conservar eje de 180°: si A mira hacia la derecha, B mira hacia la izquierda. Establecer posiciones
+    con un plano de conjunto; alternar rostros y reacciones sin cruzar el eje.
+   Voces distinguibles, actuación seria y expresiva. No modificar el texto de los diálogos. Priorizar inteligibilidad,
+    ambiente discreto, música instrumental y pausas dramáticas. Subtítulos fieles y breves.
+   Tiempos de escena y plano son objetivos de edición, no límites rígidos de generación. Cronometrar voces
+    antes de animar; usar reacciones y L-cuts para sostener frases. Si no caben, ajustar ritmo o duración dentro
+    de 70–80 s sin eliminar información.
+Entregable del agente: tres videos finales independientes. No continuar los capítulos ni inventar revelaciones
+posteriores sin aprobación.
+
+
+
+
+                                                                                         Dossier de producción · v1.0 | 1
+<PARSED TEXT FOR PAGE: 2 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / FASE 01
+
+01 La última cosecha
+Capítulo 1 · Tú nunca tuviste una hermana
+Premisa: Cada año, un pueblo de frutas celebra una ceremonia después de la cual algunos habitantes
+desaparecen inexplicablemente.
+Dirección visual: Animación 3D cinematográfica, texturas orgánicas, personajes expresivos, paleta otoñal, niebla
+y luz inquietante. Drama serio, no comedia. Mantener cabezas frutales reconocibles y cuerpos humanizados.
+Personajes / referencias maestras
+Celia (CEL): Joven cereza roja, hoja verde, cárdigan crema; curiosa, obstinada. Voz joven, cálida, urgente; miedo
+que escala a determinación. Mantener su vestuario en todo el capítulo.
+Vera (VER): Cereza rojo oscuro, vestido amarillo y hoja verde; alegre y protectora, conoce algo de la ceremonia.
+Voz cálida, en el recuerdo íntima; desde el fondo, débil y distante. No mostrarla físicamente en el túnel.
+Amalia (AMA): Cereza adulta de rasgos maduros, delantal marrón; madre aparentemente cariñosa. Voz materna
+contenida, calma inquietante y susurro final. Mantener el mismo diseño y ropa de cocina.
+Don Pera (PER): Pera antropomórfica, abrigo verde oscuro y sombrero negro; alcalde de sonrisa amable que se
+vuelve amenazante. Voz grave, paternalista, controlada.
+Escenarios y utilería
+Cocina y sala (C01): Casa rústica de madera y piedra; luz diurna cálida, mesa de trabajo y tabla de cortar; sala
+conectada con fotografía familiar. Fijar posiciones de puerta y muebles. Vestido amarillo de Vera y fotografía
+alterada.
+Plaza (C02): Pueblo de frutas, banderines otoñales, faroles, campana de bronce sobre plataforma. Trampilla
+discreta integrada en su base. Misma geometría de día y noche.
+Habitación de Vera (C03): Cuarto vacío, tablón flojo, caja pequeña, fotografía de ambas hermanas y nota. La
+fotografía hallada sí muestra a Vera; la de la sala no.
+Subsuelo (C04): Escaleras de piedra bajo la campana, pasadizo oscuro, luz localizada de farol. Mantener dirección
+de descenso y ubicación de Amalia detrás de Celia.
+Lore y regla de continuidad
+La ceremonia aparentemente altera recuerdos o conductas; los desaparecidos podrían seguir vivos; madre y
+alcalde conocen la verdad; Vera anticipó su desaparición; Celia todavía la recuerda. No explicar la causa ni
+mostrar lo que ocurre bajo la campana. La pregunta del capítulo 2 es por qué Amalia entregó a su hija.
+Hipótesis de prueba: El misterio y las teorías generan interés por una audiencia recurrente.
+
+
+
+
+                                                                                       Dossier de producción · v1.0 | 2
+<PARSED TEXT FOR PAGE: 3 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / FASE 01
+
+01 La última cosecha · escenas 1–3
+Escena 01 | 00:00–00:09 · Gancho
+Celia entra desesperada a la cocina sosteniendo el vestido amarillo de su hermana.
+CELIA —¡Mamá! ¡Vera desapareció! ¡Encontré su vestido junto al pozo!
+Amalia continúa cortando verduras, completamente tranquila.
+AMALIA —¿Vera? Celia, tú nunca has tenido una hermana.
+Desglose visual y de animación
+00:00–00:04 Primer plano de Celia irrumpiendo con el vestido amarillo visible; ligera cámara en mano contenida.
+Diálogo urgente.
+00:04–00:06 Plano detalle de Amalia cortando verduras; acción metódica sin levantar la mirada. Puede continuar
+la voz de Celia.
+00:06–00:09 Primer plano de Amalia, impasible; mirada hacia Celia. Sostener la frase y cortar en la negación.
+Sonido / montaje: Ambiente de cocina; cesa la música abruptamente después de la respuesta.
+Escena 02 | 00:09–00:20 · La fotografía
+Celia corre hacia la sala y toma una fotografía familiar. El lugar donde aparecía Vera está vacío.
+CELIA —¡No! ¡Ella estaba aquí! ¡Anoche cenamos juntas!
+Amalia se acerca y le quita la fotografía.
+AMALIA —Deja de decir tonterías. Hoy es un día importante para el pueblo.
+Desglose visual y de animación
+00:09–00:12 Plano medio de Celia entrando a la sala y tomando el marco; corte seco desde cocina.
+00:12–00:15 Inserto de fotografía: composición familiar con hueco donde debería estar Vera; reacción fuera de
+campo.
+00:15–00:20 Plano de dos y contraplano: Amalia retira el marco, calma firme; Celia mira el objeto,
+desconcertada.
+Sonido / montaje: Pasos, roce del marco, fondo tenue; evitar música que opaque el diálogo.
+Escena 03 | 00:20–00:32 · El alcalde
+Celia sale a la calle. Todos los habitantes preparan una celebración alrededor de una enorme campana de bronce.
+CELIA —¡Don Pera! ¿Ha visto a mi hermana?
+El alcalde deja de sonreír durante un instante.
+DON PERA —Aquí no desaparece nadie, pequeña. Regresa a tu casa.
+Desglose visual y de animación
+00:20–00:24 Plano de establecimiento vertical de la plaza; campana arriba, Celia en primer término, preparativos
+al fondo.
+00:24–00:27 Plano medio de Celia acercándose al alcalde, pregunta mirando hacia derecha.
+00:27–00:32 Contraplano del alcalde mirando izquierda: sonrisa se apaga, contesta y recupera su máscara social.
+Sonido / montaje: Murmullo festivo y campanillas distantes; leve nota inquietante en la pausa del alcalde.
+
+
+
+
+                                                                                         Dossier de producción · v1.0 | 3
+<PARSED TEXT FOR PAGE: 4 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / FASE 01
+
+01 La última cosecha · escenas 4–6
+Escena 04 | 00:32–00:44 · La advertencia
+Celia entra en la habitación de Vera. Está completamente vacía, excepto por una pequeña caja escondida bajo
+una tabla del suelo.
+Dentro encuentra una fotografía de ambas hermanas y una nota escrita a mano.
+VERA, VOZ EN RECUERDO —Si algún día todos me olvidan, busca debajo de la campana.
+Desglose visual y de animación
+00:32–00:36 Plano general breve del cuarto vacío; Celia se agacha junto a tabla floja.
+00:36–00:40 Detalle de manos abriendo caja y revelando foto de ambas cerezas y nota; texto legible si se añade
+en edición.
+00:40–00:44 Primer plano de Celia leyendo; iluminación lateral. Vera habla fuera de cuadro, sin sincronización
+labial.
+Sonido / montaje: Pulso grave, viento; voz de Vera íntima con reverberación leve, sin convertirla en narradora.
+Escena 05 | 00:44–00:57 · Bajo la campana
+Al anochecer, Celia encuentra una trampilla bajo la plataforma de la campana.
+Desciende por una escalera oscura. Desde el fondo escucha una voz débil.
+VERA —¿Celia?
+CELIA —¡Vera! ¡Sabía que estabas viva!
+Una mano la sujeta repentinamente del hombro.
+Desglose visual y de animación
+00:44–00:48 Plaza nocturna: plano medio de Celia abre trampilla junto a la base de la misma campana.
+00:48–00:53 Plano desde escalera, farol ilumina escalones; Celia baja, se detiene al oír a Vera.
+00:53–00:57 Primer plano de esperanza y luego sobresalto; mano de Amalia entra desde detrás y toma hombro.
+Sonido / montaje: Crujido de trampilla, pasos, eco distante de Vera, silencio tenso antes del contacto.
+Escena 06 | 00:57–01:15 · Cliffhanger
+Celia se gira aterrorizada. Es su madre.
+CELIA —¡Mamá! ¡Vera está ahí abajo!
+Amalia le tapa la boca.
+AMALIA, susurrando —Lo sé. Yo misma la entregué.
+Celia retrocede horrorizada.
+AMALIA —Y si te encuentran aquí, tendré que entregarte a ti también.
+La campana comienza a sonar. Corte a negro.
+Desglose visual y de animación
+00:57–01:02 Plano de dos en escalera: giro de Celia, madre reconocible; frase de Celia y gesto de silencio.
+01:02–01:07 Primer plano de Amalia susurrando; Celia en borde del cuadro, inmóvil.
+01:07–01:12 Reacción de Celia retrocediendo; última amenaza de Amalia en contraplano o fuera de campo.
+01:12–01:15 Primerísimo plano de ojos de Celia; vibración sonora de campana, corte a negro.
+Sonido / montaje: Campanada profunda, golpe musical y silencio. No mostrar a Vera ni el origen de la
+ceremonia.
+
+
+
+
+                                                                                     Dossier de producción · v1.0 | 4
+<PARSED TEXT FOR PAGE: 5 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / FASE 01
+
+02 Obsoletos
+Capítulo 1 · Tu vida útil ha terminado
+Premisa: En una civilización exclusivamente robótica, los modelos antiguos son desechables. Uno conserva
+recuerdos que podrían cambiar la historia de toda la sociedad.
+Dirección visual: Ciencia ficción industrial, metal oxidado, neón, maquinaria pesada y ciudades futuristas.
+Contraste de siluetas: modelos antiguos robustos, modernos elegantes. No introducir humanos. Actuación
+mediante ojos, inclinación de cabeza, manos y postura.
+Personajes / referencias maestras
+O-17 (O17): Robot industrial amarillo robusto, pintura desgastada, ojos azules. Humilde, trabajador, leal. Voz
+madura, ligeramente mecánica pero humana en intención; angustia y desconcierto. En la memoria: misma
+identidad y diseño, menos desgaste si procede. Ojos dorados solo al activar el segundo núcleo.
+N-9 (N09): Robot de mantenimiento blanco, pequeño y expresivo, silueta distinta. Curioso y compasivo. Voz ágil,
+joven, empática; luego incredulidad. Brazo reparado, no cambiar extremidades entre tomas.
+AX-1 (AX1): Robot de alta gama negro, detalles dorados, ojos blancos, acabado impecable. Voz fría, controlada,
+con autoridad. Versión de recuerdo: misma identidad, aspecto de unidad recién construida.
+Sistema (SYS): Voz automatizada sin cuerpo visible, neutra, precisa, sin emoción. Diferente de las voces de los
+personajes.
+Escenarios y utilería
+Desmantelamiento (R01): Nave industrial con plataforma, pinza hidráulica, escáner, maquinaria de desmontaje,
+pasarela elevada donde observa AX-1. Luz fría, alertas rojas. Plano de conjunto debe fijar la pinza, plataforma y
+pasarela.
+Conducto (R02): Salida técnica conectada a la nave; estrecha, industrial. Mantener dirección de escape.
+Taller abandonado (R03): Banco de reparación, cables, lámpara localizada, equipo de diagnóstico. Segundo
+núcleo de memoria en pecho de O-17; cable y proyección de recuerdos. Mantener lado del panel y posición
+relativa de N-9.
+Memoria (R04): Ciudad en construcción, robots antiguos, laboratorio de primeras unidades modernas y panel de
+autorización. Tratamiento de grabación/proyección consistente, ligeramente desaturado o con interferencia; no
+confundir presente y pasado.
+Lore y regla de continuidad
+Los modelos antiguos construyeron la civilización. O-17 posee recuerdos ocultos; AX-1 fue creado por él; O-17
+parece responsable del sistema que intenta eliminarlo. No revelar si la grabación fue manipulada, por qué
+autorizó la orden ni quién bloqueó sus recuerdos.
+Hipótesis de prueba: La injusticia, la identidad y la conspiración de ciencia ficción generan compromiso
+emocional sin recurrir al romance.
+
+
+
+
+                                                                                      Dossier de producción · v1.0 | 5
+<PARSED TEXT FOR PAGE: 6 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / FASE 01
+
+02 Obsoletos · escenas 1–3
+Escena 01 | 00:00–00:10 · Gancho
+Una pinza industrial sujeta el brazo de O-17 y lo arrastra hacia una plataforma de desmantelamiento.
+O-17 —¡Esperen! ¡Todavía funciono! ¡Puedo seguir trabajando!
+Un escáner ilumina su rostro.
+SISTEMA —Modelo O-17. Cuarenta y dos años de servicio. Vida útil terminada.
+La maquinaria comienza a encenderse.
+Desglose visual y de animación
+00:00–00:04 Plano medio cerrado de O-17 sujeto por el brazo; arrastre breve y resistencia visible. Sin daño
+gráfico.
+00:04–00:07 Primer plano del rostro, escáner cruza ojos azules; voz del sistema comienza.
+00:07–00:10 Detalle de luces de maquinaria encendiéndose; voz del sistema termina sobre la reacción de O-17.
+Sonido / montaje: Alarmas, motores hidráulicos, golpes metálicos; voz del sistema limpia sobre ambiente.
+Escena 02 | 00:10–00:20 · La humillación
+AX-1 observa el procedimiento desde una plataforma elevada.
+O-17 —¡Trabajé toda mi vida para construir esta ciudad!
+AX-1 —Y ahora estorbas en ella.
+AX-1 se retira mientras O-17 intenta liberarse.
+Desglose visual y de animación
+00:10–00:13 Plano contrapicado leve de AX-1 sobre pasarela, O-17 abajo fuera de cuadro.
+00:13–00:17 Primer plano de O-17 mirando hacia arriba; postura desesperada, diálogo.
+00:17–00:20 Contraplano AX-1, réplica fría y giro de espalda; corte a resistencia de O-17.
+Sonido / montaje: Zumbido industrial, contraste entre voz suplicante y voz indiferente; sin música excesiva.
+Escena 03 | 00:20–00:31 · El rescate
+N-9, un pequeño robot de mantenimiento, conecta un dispositivo a la maquinaria. La plataforma se detiene.
+N-9, susurrando —Tienes treinta segundos antes de que detecten el fallo.
+O-17 —¿Por qué me ayudas?
+N-9 —Porque ayer reparaste mi brazo. Vámonos.
+Ambos escapan por un conducto de mantenimiento.
+Desglose visual y de animación
+00:20–00:24 Detalle del dispositivo conectado por N-9, indicador cambia y pinza deja de operar; susurro.
+00:24–00:28 Plano de dos, O-17 se libera, intercambia frases con N-9; conservar escalas relativas.
+00:28–00:31 Plano medio posterior: ambos entran al conducto. Mantener dirección de avance.
+Sonido / montaje: Motor se apaga, clic eléctrico, pasos metálicos acelerados. Sin cuenta regresiva añadida.
+
+
+
+
+                                                                                     Dossier de producción · v1.0 | 6
+<PARSED TEXT FOR PAGE: 7 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / FASE 01
+
+02 Obsoletos · escenas 4–6
+Escena 04 | 00:31–00:43 · El segundo núcleo
+En un taller abandonado, N-9 examina una pieza dañada del pecho de O-17.
+N-9 —Qué extraño. Tienes un segundo núcleo de memoria.
+O-17 —Eso es imposible.
+N-9 conecta un cable. Los ojos de O-17 cambian de azul a dorado.
+Desglose visual y de animación
+00:31–00:35 Plano de dos frente al banco de trabajo; N-9 examina panel del pecho, O-17 quieto.
+00:35–00:39 Plano detalle de segundo núcleo y cable; diálogo de ambos sobre el detalle.
+00:39–00:43 Primer plano de ojos de O-17: cambio azul a dorado, reacción contenida.
+Sonido / montaje: Interferencia digital, pulso de tensión ascendente; sonido breve al conectar cable.
+Escena 05 | 00:43–00:57 · Los recuerdos
+Aparecen recuerdos fragmentados: una ciudad en construcción, miles de robots antiguos trabajando y un
+laboratorio donde O-17 supervisa la fabricación de las primeras unidades modernas.
+O-17 —Espera... yo estuve ahí.
+La proyección muestra a un joven AX-1 arrodillado frente a él.
+AX-1, EN EL RECUERDO —Gracias por darme la vida, creador.
+Desglose visual y de animación
+00:43–00:47 Memoria: plano vertical de ciudad en construcción y robots antiguos trabajando, con tratamiento
+de grabación.
+00:47–00:51 Laboratorio: O-17 supervisa unidades modernas; reacción/voz del O-17 presente.
+00:51–00:57 Plano de dos en memoria: AX-1 recién construido se arrodilla ante O-17 y pronuncia su frase.
+Sonido / montaje: Textura digital tenue, reverberación sutil de memoria; preservar claridad de AX-1.
+Escena 06 | 00:57–01:15 · Cliffhanger
+N-9 mira a O-17, completamente sorprendido.
+N-9 —¿Tú creaste a AX-1?
+Antes de que pueda responder, se activa otra grabación.
+En ella aparece O-17 frente a un panel de control.
+O-17, EN LA GRABACIÓN —Autorizo la eliminación de todos los modelos antiguos.
+N-9 desconecta el cable y retrocede.
+N-9 —¿Tú ordenaste todo esto?
+O-17 observa sus manos, horrorizado. Corte a negro.
+Desglose visual y de animación
+00:57–01:01 Primer plano de N-9, incredulidad; pregunta mirando a O-17.
+01:01–01:07 Grabación: O-17 frente a panel, voz inequívoca pero firme. No mostrar manipulación o causa.
+01:07–01:11 Plano medio de N-9 desconectando cable, retrocede y pregunta.
+01:11–01:15 Detalle de manos de O-17, luego rostro horrorizado; corte negro.
+Sonido / montaje: Silencio después de la grabación, golpe musical grave al final. No explicar la contradicción.
+
+
+
+
+                                                                                       Dossier de producción · v1.0 | 7
+<PARSED TEXT FOR PAGE: 8 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / FASE 01
+
+03 La ley de las bestias
+Capítulo 1 · Los burros no nacieron para ser ricos
+Premisa: En una ciudad dominada por familias de animales depredadores, un trabajador descubre que su familia
+fue despojada de una fortuna.
+Dirección visual: Animación 3D semirrealista; animales antropomórficos, trajes elegantes, rascacielos, autos de
+lujo y contrastes con barrios humildes. Melodrama empresarial serio, iluminación de alto contraste. Evitar
+apariencia de mascota o comedia.
+Personajes / referencias maestras
+Mateo (MAT): Burro gris, camisa de trabajo azul, pantalones desgastados. Honesto, inteligente, perseverante.
+Voz adulta cálida; dignidad contenida ante humillación, dolor y determinación al descubrir la verdad.
+Leonardo (LEO): León corpulento, melena oscura, traje negro, reloj dorado. Arrogante y poderoso. Voz grave,
+elegante y despreciativa; no gritar cada frase. La misma identidad en la fotografía antigua si se representa como
+joven.
+Inés (INE): Zorra rojiza, traje ejecutivo color vino. Abogada astuta y reservada. Voz firme, precisa, discreta; revela
+información por etapas, mirada sostenida al final.
+Evaristo (EVA): Padre de Mateo, burro adulto en fotografía antigua; supuestamente murió hace veinte años.
+Diseño familiar reconocible sin confundirlo con Mateo. No mostrar su paradero real en el piloto.
+Escenarios y utilería
+Sala de juntas (B01): Oficina de lujo, mesa larga, cristales con ciudad al fondo; Leonardo y ejecutivos sentados,
+Mateo de pie. Fijar posición de puerta, credencial, sobre con dinero y ubicación del reloj dorado.
+Exterior corporativo (B02): Entrada al edificio bajo lluvia, iluminación de calle y reflejos en pavimento. Mateo
+sale con caja de pertenencias; automóvil negro llega y se detiene a su lado.
+Automóvil (B03): Interior oscuro elegante; Inés y Mateo en asientos contiguos o enfrentados según diseño
+aprobado, cámara del mismo lado del eje. Maletín, fotografía antigua de Evaristo con un león joven y documentos
+de constitución. Evitar texto falso en documentos; colocar 51% legible en edición si hace falta.
+Lore y regla de continuidad
+Los depredadores dominan la jerarquía económica; Evaristo fundó la compañía y tenía 51% de las acciones;
+Leonardo se apoderó de todo; Inés conoce información confidencial; Evaristo está vivo y oculto. No explicar
+dónde se encuentra ni mostrarlo en el presente.
+Hipótesis de prueba: Indignación, fantasía de ascenso económico y satisfacción anticipada de ver a un humilde
+enfrentar a quienes lo despreciaron.
+
+
+
+
+                                                                                         Dossier de producción · v1.0 | 8
+<PARSED TEXT FOR PAGE: 9 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / FASE 01
+
+03 La ley de las bestias · escenas 1–3
+Escena 01 | 00:00–00:10 · Gancho
+Leonardo arroja un sobre lleno de dinero al suelo frente a Mateo, en presencia de varios ejecutivos.
+LEONARDO —Recógelo, burro. Es más dinero del que ganarías en toda tu vida.
+Mateo permanece inmóvil.
+MATEO —No voy a firmar algo que no hice.
+Los ejecutivos dejan de reír.
+Desglose visual y de animación
+00:00–00:04 Plano medio bajo: sobre cae al suelo junto a botas de Mateo; Leonardo visible al fondo. Comienza
+su réplica.
+00:04–00:07 Primer plano de Leonardo, sonrisa despectiva; termina frase, ejecutivos desenfocados.
+00:07–00:10 Primer plano de Mateo sin agacharse, responde; reacción breve de ejecutivos.
+Sonido / montaje: Risas discretas interrumpidas repentinamente; golpe suave del sobre en el suelo.
+Escena 02 | 00:10–00:21 · El despido
+Leonardo se levanta y se acerca lentamente a Mateo.
+LEONARDO —Faltan dos millones en las cuentas. Alguien tiene que pagar por ellos.
+MATEO —Entonces investigue a sus directivos.
+Leonardo rompe la credencial de Mateo.
+LEONARDO —Estás despedido. Los burros nacieron para cargar cosas, no para dirigir empresas.
+Desglose visual y de animación
+00:10–00:14 Plano medio de Leonardo acercándose a Mateo, superioridad marcada por altura y postura. Primera
+frase.
+00:14–00:17 Contraplano de Mateo respondiendo sin bajar mirada; detalle de Leonardo tomando la credencial.
+00:17–00:21 Inserto de credencial rota y primer plano de Leonardo; última frase puede comenzar sobre el
+inserto.
+Sonido / montaje: Rasgado de credencial, tensión grave discreta; ajustar tiempo mediante voz y cortes sin
+sacrificar inteligibilidad.
+Escena 03 | 00:21–00:32 · La abogada
+Mateo abandona el edificio bajo la lluvia, cargando una caja con sus pertenencias.
+Un automóvil negro se detiene frente a él. Inés baja la ventanilla.
+INÉS —¿Mateo Evaristo?
+MATEO —¿Quién pregunta?
+INÉS —La abogada de tu padre. Sube, tenemos que hablar.
+Desglose visual y de animación
+00:21–00:25 Plano medio vertical de Mateo saliendo bajo lluvia, caja a la altura del torso; auto se detiene al lado.
+00:25–00:28 Plano medio de Inés tras ventanilla bajada, mira a Mateo y pregunta.
+00:28–00:32 Contraplano de Mateo y regreso a Inés o plano de dos a través de ventanilla; diálogo y reacción.
+Sonido / montaje: Lluvia, motor al ralentí, ventanilla; voces por encima del ambiente.
+
+
+
+
+                                                                                       Dossier de producción · v1.0 | 9
+<PARSED TEXT FOR PAGE: 10 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / FASE 01
+
+03 La ley de las bestias · escenas 4–6
+Escena 04 | 00:32–00:44 · La fotografía
+Dentro del automóvil, Inés le entrega una fotografía antigua.
+En ella aparecen Evaristo y un león joven inaugurando la empresa.
+MATEO —Mi padre era un trabajador de esa fábrica.
+INÉS —Eso fue lo que te hicieron creer.
+Inés abre un maletín y saca varios documentos.
+Desglose visual y de animación
+00:32–00:36 Plano de dos dentro del automóvil, Inés entrega foto; ropa de Mateo húmeda por lluvia.
+00:36–00:40 Detalle de fotografía: Evaristo junto a león joven en inauguración. Mateo habla sobre el inserto.
+00:40–00:44 Primer plano de Inés, contesta y abre maletín, manteniendo orientación y luz.
+Sonido / montaje: Lluvia amortiguada por cristales, roce del papel y cierre del maletín.
+Escena 05 | 00:44–00:58 · El 51%
+Inés coloca sobre las piernas de Mateo el acta de constitución de la empresa.
+INÉS —Tu padre fundó la compañía. Era propietario del 51% de las acciones.
+MATEO —¿Mi padre? Pero... nosotros nunca tuvimos dinero.
+INÉS —Porque Leonardo se apoderó de todo cuando tú eras un niño.
+Mateo observa la fotografía y aprieta los puños.
+Desglose visual y de animación
+00:44–00:49 Detalle del acta sobre piernas de Mateo; Inés explica. Mostrar 51% solo con texto controlado.
+00:49–00:53 Primer plano de Mateo, incredulidad y pregunta; mirada hacia Inés.
+00:53–00:58 Contraplano Inés, revelación de Leonardo; corte de reacción a puños de Mateo y fotografía.
+Sonido / montaje: Cuerdas tensas contenidas, papel y silencio breve tras revelación.
+Escena 06 | 00:58–01:15 · Cliffhanger
+MATEO —Entonces puedo recuperar lo que le pertenecía.
+Inés cierra lentamente el maletín.
+INÉS —Hay un problema. Las acciones siguen a nombre de tu padre.
+MATEO —Pero murió hace veinte años.
+Inés mira a Mateo directamente a los ojos.
+INÉS —Tu padre está vivo. Leonardo lleva veinte años ocultándolo.
+Primer plano de Mateo. Corte a negro.
+Desglose visual y de animación
+00:58–01:02 Primer plano de Mateo, decisión firme. Inés cierra el maletín sobre el final de la frase.
+01:02–01:07 Contraplano Inés, tono serio; inserto breve del cierre si ayuda al ritmo.
+01:07–01:12 Reacción de Mateo y contraplano de Inés mirando directamente a él; revela que el padre está vivo.
+01:12–01:15 Primerísimo plano de Mateo, expresión de shock; corte a negro tras completar frase.
+Sonido / montaje: Crescendo de cuerdas, golpe dramático y silencio. No mostrar a Evaristo vivo.
+
+
+
+
+                                                                                    Dossier de producción · v1.0 | 10
+<PARSED TEXT FOR PAGE: 11 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / FASE 01
+
+Entrega y control de calidad
+El agente audiovisual podrá adaptar encuadres, dividir un plano en varios clips o elegir herramientas según su
+pipeline. No modificar el conflicto, las revelaciones, el canon, la identidad de los personajes ni los diálogos sin
+dejar constancia y solicitar aprobación.
+Checklist previo a exportar
+   Gancho visual legible desde el primer fotograma, incluso sin audio.
+   Cada diálogo coincide con el guion; voces diferenciadas y sincronización labial o cobertura de reacción
+    coherente.
+   Identidad, escala, vestuario, utilería, dirección de miradas y geografía de los escenarios estables.
+   Sin deformaciones evidentes, objetos que aparecen espontáneamente, personajes duplicados o texto
+    generado ilegible.
+   Ritmo ajustado a la actuación; conservar el silencio y el golpe final de cada episodio.
+   Subtítulos dentro de área segura, sin marcas de agua, logos ni llamada a la acción añadida.
+   Final comprensible, inquietante o impactante; no revelar el siguiente capítulo.
+   Exportar tres archivos independientes, verticales, con audio limpio y nombres identificables.
+Registro para el análisis posterior
+Entregar los tres videos finales, o un informe de lo sucedido durante la producción. Si se publican, registrar
+plataforma, fecha, duración real, alcance/reproducciones y métricas comparables en el mismo intervalo desde
+publicación (por ejemplo 24 h y 7 días).
+   Retención al segundo 3 y curva de retención, si están disponibles.
+   Tiempo medio de reproducción y porcentaje de finalización.
+   Compartidos, comentarios, nuevos seguidores y solicitudes de capítulo 2.
+   Problemas de generación: intentos por toma, cambios de diseño, fallos de audio, escenas descartadas y
+    costo/tiempo aproximado.
+Lectura de resultados
+Los tres pilotos varían a la vez en universo, género y tratamiento visual: la prueba compara conceptos completos,
+no permite atribuir causalmente el éxito a una sola variable. Evaluar el video terminado antes de modificar la
+historia. No producir una temporada completa hasta observar resultados.
+Procedencia y decisiones de producción
+Base: los tres guiones literarios desarrollados en la conversación del Laboratorio de novelas verticales con IA y su
+investigación previa. Se preservan las seis escenas y los diálogos de cada piloto. Los detalles de vestuario no
+establecidos, referencias de escenario, encuadres, subdivisiones de tiempo y dirección vocal son propuestas
+añadidas para el agente; no constituyen imágenes o videos generados. Los tiempos exactos deben validarse con el
+audio real, en particular las escenas con diálogo denso.
+
+
+
+
+                                                                                         Dossier de producción · v1.0 | 11
