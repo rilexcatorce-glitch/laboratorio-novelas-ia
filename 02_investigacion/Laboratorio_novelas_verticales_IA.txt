@@ -1,0 +1,132 @@
+<PARSED TEXT FOR PAGE: 1 / 3>
+LABORATORIO CREATIVO / FICCIÓN VERTICAL CON IA
+
+
+Laboratorio de novelas
+verticales con IA
+DOCUMENTO MAESTRO / 07 DIC 2026 / VERSIÓN 0.1
+
+
+
+Propósito
+Investigar mediante pilotos qué universos, personajes, géneros y tratamientos audiovisuales generan interés y
+continuidad de audiencia. No asumir que las tendencias observadas garantizan viralidad. Crear propiedad
+intelectual original y una metodología reutilizable.
+
+
+
+Base de conocimiento
+Narrativa: Premisa con conflicto, personajes reconocibles, gancho visual inmediato, fricción visible, giro y resolución
+parcial. Cada episodio debe cumplir las promesas narrativas previas.
+Lore: Biblia del universo, canon, relaciones, secretos y evolución de personajes. Elegir entre arco continuo,
+aventuras independientes, antología o universo compartido.
+Dirección: Formato 9:16; estética consistente, referencias de personajes y escenarios, continuidad espacial,
+actuación vocal expresiva, montaje al servicio de la emoción y diálogo inteligible.
+Producción: Separar concepto, guion, storyboard, generación, audio, edición, control de calidad y métricas.
+Mantener el sistema independiente del proveedor de IA.
+Evidencia: La investigación de octubre–noviembre de 2026 y el informe de Gemini aportado en Texto pegado.txt
+son antecedentes; las cifras comerciales, reglas de plataformas y especificaciones no fueron verificadas
+exhaustivamente. Las propuestas creativas son hipótesis.
+
+
+
+Primera ronda de experimentación
+Seleccionar 2–3 conceptos de las páginas siguientes. Crear un episodio piloto por concepto con duración y esfuerzo
+comparables. Publicar o evaluar en condiciones similares; registrar retención inicial, tiempo de visualización,
+finalización, compartidos, comentarios sobre la historia, solicitudes de continuación y costo por piloto. No decidir
+por vistas aisladas. Si hay señales prometedoras, probar un segundo episodio y ajustar una variable a la vez.
+Estado: conceptos propuestos; ninguna novela seleccionada ni producida todavía. Los guiones se desarrollarán después de la selección.
+
+
+
+
+                                                                                                     Documento maestro • v0.1 | 1
+<PARSED TEXT FOR PAGE: 2 / 3>
+LABORATORIO CREATIVO / FICCIÓN VERTICAL CON IA
+
+Conceptos para pilotos / 01–05
+Propuestas originales. No son tendencias verificadas ni guiones completos.
+
+01 La última cosecha
+Frutas antropomórficas · Terror psicológico · Misterio
+En un pueblo de frutas, una cereza descubre que quienes participan en la ceremonia anual nunca regresan, y que
+sus familiares actúan como si jamás hubieran existido.
+Estética: Animación 3D cinematográfica, personajes adorables y ambientes inquietantes. Atractivo: Secretos,
+desapariciones y teorías.
+
+02 La ley de las bestias
+Animales antropomórficos · Poder · Drama empresarial
+Una ciudad controlada por familias de leones, lobos y tigres. Un burro despedido y humillado descubre información
+que podría destruir el imperio de la familia más poderosa.
+Estética: Animales humanizados, lujo y cinematografía dramática. Atractivo: Ascenso social, venganza y luchas de
+poder.
+
+03 El refrigerador
+Alimentos humanizados · Comedia negra · Drama absurdo
+Los alimentos de un refrigerador comienzan a desaparecer. Algunos intentan sobrevivir mientras otros explotan el
+caos para conquistar privilegios y traicionar a sus vecinos.
+Estética: Caricatura táctil y escenarios domésticos gigantescos. Atractivo: Humor absurdo y reglas propias del
+universo.
+
+04 La heredera invisible
+Humanos · Telenovela mexicana · Venganza
+Una empleada doméstica descubre que es la verdadera heredera de la fortuna familiar. Oculta su identidad
+mientras investiga la desaparición de su madre.
+Estética: Actores de IA, mansiones, haciendas y dramatismo mexicano. Atractivo: Identidad oculta, injusticia y
+justicia emocional.
+
+05 Obsoletos
+Robots humanizados · Ciencia ficción · Drama social
+Un robot trabajador recibe una orden de desmantelamiento y descubre que sus recuerdos contienen un secreto
+sobre el origen de su civilización.
+Estética: Metal desgastado, futurismo industrial y contrastes tecnológicos. Atractivo: Supervivencia, conspiración e
+identidad.
+
+
+
+
+                                                                                        Documento maestro • v0.1 | 2
+<PARSED TEXT FOR PAGE: 3 / 3>
+LABORATORIO CREATIVO / FICCIÓN VERTICAL CON IA
+
+Conceptos para pilotos / 06–10
+Propuestas originales. No son tendencias verificadas ni guiones completos.
+
+06 Las nueve vidas de Milo
+Gatos antropomórficos · Drama familiar · Superación
+Un gato que trabaja como repartidor adopta a una gatita abandonada. Para construir una familia deberá afrontar
+deudas, prejuicios y la aparición de alguien que reclama a la pequeña.
+Estética: Animación 3D cálida, barrio cotidiano y expresiones emotivas. Atractivo: Apego, sacrificio y conflictos
+familiares.
+
+07 La oficina de los inútiles
+Objetos de oficina humanizados · Comedia laboral · Sátira
+Una vieja engrapadora dirige un equipo de útiles de oficina amenazado por una empresa digital. Sus empleados
+conspiran para conservar sus puestos y el ascenso desata rivalidades absurdas.
+Estética: Animación estilizada, texturas reales y humor visual. Atractivo: Humor reconocible, rivalidades y episodios
+independientes.
+
+08 El pacto de ceniza
+Fantasía medieval · Romance oscuro · Misterio
+Una joven curandera es obligada a casarse con un príncipe acusado de destruir su reino. Descubre que su familia ha
+escondido durante generaciones una maldición ligada a ambos.
+Estética: Fantasía cinematográfica, castillos, sombras y magia. Atractivo: Romance prohibido, secretos de linaje y
+poder oculto.
+
+09 Turno de noche
+Máquinas humanizadas · Drama industrial · Suspenso
+En una mina operada por máquinas autónomas, una excavadora veterana descubre que los accidentes no son fallas
+mecánicas. Su investigación enfrenta a trabajadores y propietarios.
+Estética: Maquinaria expresiva, realismo industrial y atmósfera nocturna. Atractivo: Misterio, lealtad y corrupción.
+
+10 El barrio de los monstruos
+Criaturas fantásticas · Comedia dramática · Vida cotidiana
+Un fantasma, un vampiro y una bruja comparten una casa para sobrevivir a los alquileres de una ciudad de
+monstruos. Sus vidas se complican cuando llega una vecina humana que desconoce su secreto.
+Estética: Caricatura gótica colorida, humor expresivo y ambientes urbanos. Atractivo: Comedia de convivencia,
+secretos y personajes recurrentes.
+
+
+
+
+                                                                                          Documento maestro • v0.1 | 3
