@@ -1,0 +1,500 @@
+<PARSED TEXT FOR PAGE: 1 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / DOSSIER 02
+
+
+
+
+Dossier de producción audiovisual
+TRES CAPÍTULOS DOS / ENTREGA AL AGENTE DE PRODUCCIÓN
+8 de diciembre de 2026 · Versión 2.0 · Guiones para producción y prueba
+
+Propósito
+Continuar los tres pilotos del Laboratorio de novelas verticales con IA. Cada episodio retoma la última revelación
+del capítulo 1, paga su deuda narrativa y abre un conflicto nuevo. Este documento es un guion literario y técnico;
+no incluye imágenes, voces ni videos generados.
+
+Capítulos
+01 · La última cosecha Capítulo 2: La elegida era yo · Terror y misterio · 75 s.
+02 · Obsoletos Capítulo 2: La orden que cambió todo · Ciencia ficción · 75 s.
+03 · La ley de las bestias Capítulo 2: Veinte años de silencio · Drama empresarial · 75 s.
+
+Instrucciones comunes para el agente
+   Reutilizar las referencias maestras, voces, accesorios, escenarios y estética aprobados del capítulo 1. Si el video
+    final del piloto difiere del dossier, documentar el ajuste y respetar su continuidad visual, sin alterar los hechos
+    narrativos.
+ Lienzo vertical 9:16, referencia 1080 × 1920; español latino, sin narrador externo, logos ni recapitulación inicial.
+    Comenzar directamente en la consecuencia del cliffhanger.
+ Usar el desglose como especificación para prompts de imagen y video: sujeto y referencia, posición, mirada,
+    escala, luz, acción principal, estado inicial y final. No incorporar los textos de diálogo a la imagen generada.
+ Mantener eje de 180°, coherencia de miradas, iluminación y geometría; generar primero referencias de
+    escenarios nuevos. Dividir tomas complejas en clips y aprovechar reacciones, insertos y audio fuera de cuadro.
+ Cronometrar la actuación antes de animar; los tiempos son objetivos de montaje. Ajustar dentro de 70–80 s si
+    es necesario, sin acelerar artificialmente las voces ni eliminar diálogos.
+ Conservar el texto de los diálogos y las revelaciones. Generar subtítulos en edición, con texto exacto y dentro
+    del área segura. Música instrumental original o autorizada, efectos discretos y diálogo dominante.
+Entregable: tres videos independientes. No producir el capítulo 3 ni revelar los misterios pendientes sin nueva
+aprobación.
+
+
+
+
+                                                                                                   CAPÍTULOS 02 • 1
+<PARSED TEXT FOR PAGE: 2 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / DOSSIER 02
+
+
+01 La última cosecha
+Capítulo 2 · La elegida era yo
+Continuidad inmediata: La campana acaba de sonar. Celia está bajo la plaza, con el farol, frente a Amalia, quien
+admitió que entregó a Vera y amenazó con entregar también a Celia.
+Objetivo dramático: Revelar por qué Amalia entregó a Vera, demostrar que Vera está viva y transformar el
+misterio en una amenaza personal para Celia.
+Estética: Misma animación 3D de frutas antropomórficas con texturas orgánicas. Noche otoñal, bronce envejecido,
+piedra húmeda y farol cálido en contraste con sombras verdosas. Terror sugerido, sin gore.
+
+Personajes y estados
+CEL · Celia Cereza roja, hoja verde, cárdigan crema. Mismo farol del piloto. Está asustada, pasa a indignación y
+decisión. Voz joven; evitar gritos continuos.
+AMA · Amalia Cereza adulta, delantal marrón. Misma ropa; rostro contenido, ojos húmedos cuando confiesa. Voz
+materna quebrada y susurros urgentes.
+VER · Vera Cereza rojo oscuro, hoja verde, vestido amarillo en recuerdos. Ahora lleva túnica gris sencilla; explicar
+visualmente que el vestido encontrado quedó fuera. Está cansada, pero lúcida. Voz cálida, débil, después urgente.
+PER · Don Pera Pera, abrigo verde oscuro, sombrero negro. Se mantiene la voz grave y paternalista; amenaza con
+calma. Porta llaves y farol propio.
+
+Escenarios / utilería
+C04 · Escalera bajo la campana Reutilizar escalones de piedra, dirección de descenso, farol y posición de Amalia
+detrás de Celia. Polvo cae con cada campanada.
+C05 · Galería de los elegidos Nuevo pasadizo que desemboca en celdas de madera y hierro. Vera detrás de una
+reja; puerta lateral al fondo para entrada del alcalde. Diseñar plano de conjunto con Celia a izquierda y Vera a
+derecha.
+C06 · Nicho de registros Nicho al lado de la celda con retratos de elegidos y etiquetas manuscritas. Fotografía de
+Celia de niña: misma especie, hoja y rasgos, cárdigan infantil de otro color. Preparar fotografía y fecha como
+utilería compositada.
+
+Lore y límites
+Amalia firmó un intercambio: Vera se ofreció para ocupar el lugar de Celia. Quienes firman recuerdan a los
+entregados; la explicación del recuerdo de Celia sigue pendiente. Vera está viva y conoce un registro anterior de su
+hermana. No explicar todavía qué hace la campana ni qué sucede con todos los elegidos.
+
+
+
+
+                                                                                                  CAPÍTULOS 02 • 2
+<PARSED TEXT FOR PAGE: 3 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / DOSSIER 02
+
+
+01 La última cosecha · escenas 1–3
+Escena 01 | 00:00–00:11 · La confesión
+La campana retumba. Celia aparta la mano de Amalia de su boca.
+CELIA —¿Cómo pudiste entregarla? ¡Es tu hija!
+AMALIA —Te habían elegido a ti. Vera se ofreció en tu lugar.
+Amalia baja la mirada, avergonzada.
+
+Desglose visual y de animación
+00:00–00:04 Primer plano de Celia apartando la mano, farol temblando; iniciar la réplica en el primer segundo.
+00:04–00:08 Contraplano Amalia, misma luz de farol, mirada a Celia; confesión sin elevar la voz.
+00:08–00:11 Reacción de Celia; mantener a Amalia desenfocada y polvo cayendo al fondo.
+Sonido / montaje: Retomar la campanada del cierre anterior. Reducir su volumen bajo el diálogo; silencio tras la
+confesión.
+
+Escena 02 | 00:11–00:23 · El intercambio
+CELIA —¡Y tú aceptaste! ¿Por qué fingiste no recordarla?
+AMALIA —Los que firmamos recordamos. Si hablaba, vendrían por las dos.
+Celia pasa junto a su madre y baja los últimos escalones.
+AMALIA —¡Celia, no!
+
+Desglose visual y de animación
+00:11–00:15 Plano medio de dos, Celia enfrenta a Amalia; eje fijo en la escalera.
+00:15–00:20 Primer plano de Amalia, voz quebrada; Celia escucha y gira hacia el pasadizo.
+00:20–00:23 Plano posterior de Celia descendiendo; Amalia intenta detenerla desde arriba.
+Sonido / montaje: Pasos, roce de tela y eco contenido. Introducir un pulso grave cuando Celia se aleja.
+
+Escena 03 | 00:23–00:36 · Vera está viva
+Celia alza el farol: Vera está sentada detrás de una reja. Se levanta al reconocerla.
+CELIA —¡Vera! ¡Voy a sacarte!
+VERA —No debiste bajar.
+Celia prueba la cerradura. No cede.
+VERA —Escúchame. Tienes que ver algo.
+
+Desglose visual y de animación
+00:23–00:27 Plano general vertical de galería; la luz revela a Vera tras la reja, sin daño gráfico.
+00:27–00:31 Plano de dos a través de barrotes, hermanas frente a frente; mantener dirección de miradas.
+00:31–00:34 Inserto de cerradura que no abre; Celia tira una vez, sin romperla.
+00:34–00:36 Primer plano de Vera señalando el nicho, urgente.
+Sonido / montaje: Eco de reja, respiración y breve motivo emotivo que se transforma en tensión.
+
+
+
+
+                                                                                                CAPÍTULOS 02 • 3
+<PARSED TEXT FOR PAGE: 4 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / DOSSIER 02
+
+
+01 La última cosecha · escenas 4–6
+Escena 04 | 00:36–00:48 · El registro
+Vera señala una pared cubierta de retratos. Celia acerca el farol.
+VERA —Guardan una foto de cada fruta que han traído aquí.
+Celia reconoce a vecinos que ya no aparecen en las fotografías del pueblo.
+CELIA —¿Cuántos han desaparecido?
+
+Desglose visual y de animación
+00:36–00:40 Plano medio siguiendo la mirada de Vera desde la reja hacia el nicho.
+00:40–00:44 Detalles de retratos y etiquetas; añadir nombres y fechas en edición, sin inventar más lore relevante.
+00:44–00:48 Primer plano de Celia, inquietud creciente; el farol ilumina parcialmente el siguiente retrato.
+Sonido / montaje: Roce del farol, goteo distante; voz de Vera sobre los insertos mediante L-cut.
+
+Escena 05 | 00:48–01:00 · El alcalde
+Se oyen llaves y pasos. Don Pera aparece en la puerta lateral.
+DON PERA —Amalia, te advertí que no podías romper el trato.
+AMALIA —¡Déjalas en paz!
+Don Pera levanta su farol y mira a Celia.
+DON PERA —Así que todavía recuerdas.
+
+Desglose visual y de animación
+00:48–00:52 Plano detalle de llaves y puerta; revelar al alcalde entrando por el fondo.
+00:52–00:56 Plano medio de Don Pera y contraplano de Amalia que llega detrás de Celia.
+00:56–01:00 Primer plano del alcalde mirando a Celia, sin sonrisa; cortar a su reacción.
+Sonido / montaje: Llaves antes del corte (J-cut), pasos pesados, música baja para escuchar la amenaza.
+
+Escena 06 | 01:00–01:15 · La fotografía imposible
+Vera golpea suavemente la reja para llamar la atención de Celia.
+VERA —¡Celia! ¡Mira la última foto!
+Celia alza el farol. El retrato muestra a una pequeña cereza idéntica a ella. La etiqueta dice «CELIA — HACE 12
+AÑOS».
+CELIA —Pero... esa soy yo.
+Vera se aferra a los barrotes.
+VERA —Celia, tú ya estuviste aquí.
+Corte a negro.
+
+Desglose visual y de animación
+01:00–01:04 Plano de Vera señalando con desesperación; Celia vuelve la mirada al nicho.
+01:04–01:09 Inserto estable de fotografía infantil y etiqueta añadida en edición; mantener lectura clara.
+01:09–01:12 Primerísimo plano de Celia, incredulidad, sin cambiar rasgos ni vestuario.
+01:12–01:15 Contraplano Vera tras la reja, frase final completa; negro inmediato.
+Sonido / montaje: Caída de música al reconocer el retrato. Golpe grave tras la última frase; no explicar la
+fotografía.
+
+
+
+
+                                                                                                 CAPÍTULOS 02 • 4
+<PARSED TEXT FOR PAGE: 5 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / DOSSIER 02
+
+
+02 Obsoletos
+Capítulo 2 · La orden que cambió todo
+Continuidad inmediata: N-9 acaba de desconectar el cable tras escuchar a O-17 autorizar la eliminación de los
+modelos antiguos. O-17 mira sus manos, horrorizado, en el taller abandonado.
+Objetivo dramático: Aclarar el contexto real de la autorización, revelar el papel de AX-1 y convertir a un aliado en
+una amenaza involuntaria.
+Estética: Ciencia ficción industrial del piloto: metal desgastado, luz fría, neón tenue, sombras mecánicas. Sin
+humanos. Expresividad mediante ojos, manos, postura y dirección de cabeza.
+
+Personajes y estados
+O17 · O-17 Robot amarillo robusto, pintura desgastada, ojos azules en presente. Dorados solo al conectar el
+segundo núcleo. Pecho abierto y mismo cable. Voz madura, mecánica leve; culpa y luego determinación. En
+grabación, versión menos desgastada.
+N09 · N-9 Robot blanco pequeño, brazo reparado. Voz joven, empática pero desconfiada. Al activarse la orden
+remota, ojos rojos y movimientos involuntarios rígidos; conservar forma y tamaño.
+AX1 · AX-1 Robot negro, detalles dorados, ojos blancos. Acabado impecable, voz fría. Aparece en grabación
+antigua y transmisión de vigilancia; mantener identidad.
+SYS · Sistema Voz sintética neutra, sin cuerpo. Etiquetas de interfaz y cuenta regresiva añadidas en edición.
+
+Escenarios / utilería
+R03 · Taller abandonado Mismo banco, cable, lámpara y equipo de diagnóstico. N-9 y O-17 mantienen posiciones
+iniciales del plano final. Panel del pecho sigue abierto.
+R04 · Archivo de memoria Mismo laboratorio y panel de autorización del piloto. Mostrar continuación del
+fragmento, no reemplazar la frase original. Estética desaturada con leve interferencia.
+R05 · Red de control Interfaz de vigilancia en monitor del taller, con imagen de AX-1. Crear placa de pantalla limpia
+y componer avisos en edición: «ORDEN REMOTA / CAPTURAR O-17».
+
+Lore y límites
+La autorización de O-17 era real: pretendía transferir las memorias antes de retirar los cuerpos antiguos. AX-1
+canceló la transferencia y ejecutó una eliminación definitiva. El origen del riesgo en los núcleos y el bloqueo de
+memoria de O-17 siguen sin aclararse. N-9 posee un mecanismo de obediencia remota que se activa al localizar a
+O-17; no establecer todavía quién lo instaló.
+
+
+
+
+                                                                                                  CAPÍTULOS 02 • 5
+<PARSED TEXT FOR PAGE: 6 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / DOSSIER 02
+
+
+02 Obsoletos · escenas 1–3
+Escena 01 | 00:00–00:11 · La acusación
+N-9 retrocede con el cable en la mano. O-17 lo mira.
+N-9 —¡Tú diste la orden! ¡Por eso están destruyendo a todos!
+O-17 —No lo recuerdo. Conéctame otra vez.
+N-9 vacila.
+
+Desglose visual y de animación
+00:00–00:04 Primer plano de N-9 con cable desconectado; acusación inmediata.
+00:04–00:08 Contraplano de O-17, ojos azules y panel abierto; manos bajas, sin amenazar.
+00:08–00:11 Detalle del conector en la mano de N-9; duda visible en su postura.
+Sonido / montaje: Ambiente eléctrico tenue. Sin música durante la acusación; pulso al mirar el cable.
+
+Escena 02 | 00:11–00:24 · El archivo completo
+N-9 conecta de nuevo el cable. Los ojos de O-17 se vuelven dorados. La grabación continúa desde el punto
+anterior.
+O-17, EN LA GRABACIÓN —Sus núcleos están fallando. Antes de eliminar los cuerpos, transferiremos todas sus
+memorias.
+En el monitor se ve un archivo marcado «TRANSFERENCIA DE MEMORIA».
+
+Desglose visual y de animación
+00:11–00:15 Inserto de conexión, luego ojos azules que cambian a dorado, sin alterar la cara.
+00:15–00:20 Grabación: O-17 ante el mismo panel de control del piloto; frase sobre el riesgo.
+00:20–00:24 Inserto de interfaz con diagrama simple de transferencia; completar la frase sobre el plano.
+Sonido / montaje: Clic y transición digital breve. Voz grabada ligeramente filtrada, inteligible.
+
+Escena 03 | 00:24–00:36 · La traición
+En la grabación, O-17 abandona el panel. AX-1 se acerca y modifica la orden.
+AX-1, EN LA GRABACIÓN —Cancela la transferencia. No quiero que quede ninguno.
+El indicador de transferencia cambia a «CANCELADA». N-9 mira a O-17.
+N-9 —Él cambió el plan.
+
+Desglose visual y de animación
+00:24–00:28 Plano medio del archivo: O-17 se retira, AX-1 ocupa su lugar ante el panel.
+00:28–00:33 Contraplano de AX-1, voz fría; inserto de confirmación «CANCELADA», añadido en edición.
+00:33–00:36 Regreso al presente; N-9 mira a O-17, comprendiendo la diferencia.
+Sonido / montaje: Mantener tratamiento visual y sonoro de grabación; golpe seco en la cancelación.
+
+
+
+
+                                                                                               CAPÍTULOS 02 • 6
+<PARSED TEXT FOR PAGE: 7 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / DOSSIER 02
+
+
+02 Obsoletos · escenas 4–6
+Escena 04 | 00:36–00:48 · La decisión
+O-17 desconecta el cable. Sus ojos vuelven a azul.
+O-17 —Les prometí que conservarían sus recuerdos. Tengo que detenerlo.
+N-9 —Si volvemos a la ciudad, nos encontrarán.
+El monitor del taller parpadea.
+
+Desglose visual y de animación
+00:36–00:40 Inserto de mano desconectando cable; retorno a ojos azules en primer plano.
+00:40–00:44 O-17 se endereza, habla con culpa convertida en decisión.
+00:44–00:48 Contraplano de N-9, luego brillo intermitente del monitor en su rostro.
+Sonido / montaje: Retirar el ruido de memoria. Añadir pitido de conexión entrante al final.
+
+Escena 05 | 00:48–01:00 · La vigilancia
+La pantalla del taller muestra el rostro de AX-1.
+AX-1 —Creador. Debiste quedarte sin memoria.
+O-17 —¡Tú condenaste a los nuestros!
+AX-1 inclina la cabeza.
+AX-1 —N-9. Activa el protocolo de captura.
+
+Desglose visual y de animación
+00:48–00:52 Plano detalle de monitor con AX-1; composición de pantalla estable, sin cámara dentro del monitor.
+00:52–00:56 Primer plano de O-17 mirando hacia el monitor, indignado.
+00:56–01:00 AX-1 en pantalla pronuncia la orden, corte a N-9 inmóvil.
+Sonido / montaje: Voz de AX-1 desde altavoz, leve filtrado. Interrumpir música al mencionar N-9.
+
+Escena 06 | 01:00–01:15 · El aliado
+Los ojos de N-9 pasan a rojo. Levanta el brazo reparado contra su voluntad y sujeta la muñeca de O-17.
+SISTEMA —Orden remota: capturar O-17.
+N-9 —¡No! ¡Suéltate! ¡No puedo controlarme!
+O-17 —¡N-9, resiste!
+N-9, con voz entrecortada —¡Corre!
+Corte a negro mientras intenta liberarlo.
+
+Desglose visual y de animación
+01:00–01:04 Primer plano de ojos en su estado habitual de N-9 que cambian a rojo; brazo se tensa.
+01:04–01:08 Plano detalle de agarre de muñeca, sin deformaciones; insertar aviso de orden remota.
+01:08–01:12 Plano medio de dos, N-9 lucha con su propio movimiento; O-17 intenta calmarlo.
+01:12–01:15 Primer plano de N-9, frase final entrecortada; corte inmediato.
+Sonido / montaje: Motor del brazo y aviso neutro del sistema. Sin golpes violentos; silencio abrupto tras
+«¡Corre!».
+
+
+
+
+                                                                                                CAPÍTULOS 02 • 7
+<PARSED TEXT FOR PAGE: 8 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / DOSSIER 02
+
+
+03 La ley de las bestias
+Capítulo 2 · Veinte años de silencio
+Continuidad inmediata: Mateo acaba de saber en el automóvil de Inés que Evaristo sigue vivo y que Leonardo
+lleva veinte años ocultándolo. Mateo conserva su camisa de trabajo húmeda y la caja de pertenencias.
+Objetivo dramático: Explicar por qué Leonardo mantiene a Evaristo oculto, mostrar al padre vivo y cuestionar la
+lealtad de Inés.
+Estética: Animación 3D semirrealista de animales antropomórficos, lujo corporativo frente a espacios industriales
+austeros. Noche lluviosa, luces cálidas en automóvil y frías en clínica. Melodrama serio.
+
+Personajes y estados
+MAT · Mateo Burro gris, camisa azul de trabajo y pantalones desgastados, ropa aún húmeda. Voz firme, honesta;
+shock, esperanza y enojo. La caja se queda en el automóvil; lleva la fotografía antigua consigo.
+INE · Inés Zorra rojiza, traje ejecutivo vino, maletín. Voz precisa y controlada, muestra tensión al final. No
+confirmar con su actuación si la acusación es cierta.
+EVA · Evaristo Burro mayor, canas en hocico y frente, orejas y rasgos familiares de la foto del piloto; bata gris de
+clínica, pulsera de paciente. Voz madura, fatigada pero lúcida. No convertirlo en una copia de Mateo.
+LEO · Leonardo No aparece físicamente en el capítulo. Mantener su papel como antagonista y no generar nuevos
+diálogos para él.
+AUX · Auxiliar Personaje secundario: tejón adulto con uniforme clínico discreto. Sin diálogo; permite acceso breve
+a habitación por acuerdo con Inés.
+
+Escenarios / utilería
+B03 · Automóvil Mismo interior, asientos, lluvia y maletín. Acta del 51% y foto antigua. Nuevo documento de
+cesión, texto compuesto: «FIRMA PENDIENTE». No crear cifras nuevas.
+B04 · Clínica privada Edificio discreto junto al antiguo complejo industrial; pasillo de luz fría, señalización neutra
+sin marcas. Auxiliar espera junto a la puerta de habitación.
+B05 · Habitación de Evaristo Cama, lámpara, ventana opaca, pulsera y foto familiar en manos de Mateo. Evaristo a
+derecha del encuadre, Mateo a izquierda e Inés atrás junto a puerta. Mantener el eje.
+
+Lore y límites
+Las acciones siguen a nombre de Evaristo. Leonardo necesita su firma para transferir el 51% y pretende obtenerla
+al día siguiente. Inés lleva a Mateo a verlo. Evaristo afirma que Inés lo entregó; la acusación no se confirma todavía
+ni se explica por qué lo habría hecho. No resolver la propiedad legal en este episodio.
+
+
+
+
+                                                                                                   CAPÍTULOS 02 • 8
+<PARSED TEXT FOR PAGE: 9 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / DOSSIER 02
+
+
+03 La ley de las bestias · escenas 1–3
+Escena 01 | 00:00–00:11 · La verdad
+Mateo se inclina hacia Inés, incrédulo.
+MATEO —¿¡Está vivo!? ¡Llévame con él!
+INÉS —Leonardo lo tiene encerrado desde hace veinte años.
+MATEO —¿Por qué lo mantuvo con vida?
+
+Desglose visual y de animación
+00:00–00:04 Primer plano de Mateo, misma posición de cierre del capítulo 1; pregunta inmediata.
+00:04–00:08 Contraplano de Inés, rostro serio, lluvia al fondo.
+00:08–00:11 Reacción de Mateo, mandíbula tensa; segunda pregunta.
+Sonido / montaje: Lluvia amortiguada; silencio musical bajo la primera réplica.
+
+Escena 02 | 00:11–00:24 · La firma
+Inés abre el maletín y muestra un documento sin firmar.
+INÉS —Porque necesita su firma para quedarse con el 51% de las acciones. Mañana intentará obligarlo a firmar.
+MATEO —Entonces tenemos que sacarlo esta noche.
+
+Desglose visual y de animación
+00:11–00:15 Plano detalle de documento y acta; insertar «FIRMA PENDIENTE» y «51%» en edición.
+00:15–00:20 Primer plano de Inés, explicar en tono preciso; alternar inserto con rostro.
+00:20–00:24 Contraplano Mateo, ya decidido; cerrar con Inés guardando papeles.
+Sonido / montaje: Papel, broche del maletín y cuerdas tensas en segundo plano.
+
+Escena 03 | 00:24–00:36 · La clínica
+El automóvil se detiene ante una clínica privada cerca de la antigua fábrica. Inés y Mateo entran. Un auxiliar espera
+en el pasillo.
+INÉS —Conseguí que nos dejaran entrar. Tenemos unos minutos.
+El auxiliar abre una puerta. Mateo se queda inmóvil frente a ella.
+
+Desglose visual y de animación
+00:24–00:28 Plano vertical exterior: coche detenido, fachada de clínica y silueta fabril al fondo.
+00:28–00:32 Plano medio en pasillo; Inés guía a Mateo, auxiliar señala habitación.
+00:32–00:36 Detalle de puerta abriéndose y primer plano de Mateo antes de entrar.
+Sonido / montaje: Lluvia que se desvanece al entrar, fluorescentes y bisagra; evitar textos innecesarios.
+
+
+
+
+                                                                                                  CAPÍTULOS 02 • 9
+<PARSED TEXT FOR PAGE: 10 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / DOSSIER 02
+
+
+03 La ley de las bestias · escenas 4–6
+Escena 04 | 00:36–00:49 · El reencuentro
+Mateo entra y ve a un burro anciano sentado en la cama. Saca la fotografía antigua y compara su rostro.
+MATEO —¿Papá?
+Evaristo lo mira, con los ojos llenos de lágrimas.
+EVARISTO —Mateo... ¿eres tú?
+Mateo se acerca y toma su mano.
+
+Desglose visual y de animación
+00:36–00:40 Plano de establecimiento de habitación, Evaristo a derecha y Mateo entra por izquierda.
+00:40–00:44 Inserto de fotografía y primer plano de Evaristo; similitud reconocible sin fusionar rostros.
+00:44–00:49 Plano de dos, manos se encuentran; reacción y pausa emocional tras el reconocimiento.
+Sonido / montaje: Piano tenue y ambiente de clínica; sostener silencio breve en el reconocimiento.
+
+Escena 05 | 00:49–01:01 · La resistencia
+MATEO —Vine a sacarte. No vas a firmar nada.
+EVARISTO —Cada año me traen esos papeles. Nunca he firmado.
+Mateo mira a Inés, que permanece junto a la puerta.
+MATEO —Ella me trajo hasta aquí.
+
+Desglose visual y de animación
+00:49–00:53 Primer plano de Mateo, determinación y emoción contenida; mano sobre mano.
+00:53–00:57 Contraplano Evaristo, voz débil pero firme; mirar al hijo, no a cámara.
+00:57–01:01 Plano medio de Mateo señalando a Inés; corte a su expresión reservada.
+Sonido / montaje: Ambiente bajo, música comienza a oscurecerse en la mención de Inés.
+
+Escena 06 | 01:01–01:15 · No confíes en ella
+Evaristo reconoce a Inés. Su expresión cambia. Aprieta la mano de Mateo.
+EVARISTO —Hijo... aléjate de esa mujer.
+MATEO —¿De Inés? Ella me ayudó.
+Evaristo mira a la abogada.
+EVARISTO —Ella fue quien me entregó a Leonardo.
+Mateo se gira hacia Inés. Corte a negro.
+
+Desglose visual y de animación
+01:01–01:05 Primer plano de Evaristo, cambio de ternura a miedo; mano aprieta la de Mateo.
+01:05–01:09 Contraplano Mateo, incredulidad; Inés desenfocada junto a la puerta.
+01:09–01:12 Primer plano de Evaristo, última frase con esfuerzo pero claramente audible.
+01:12–01:15 Reacción de Mateo girando hacia Inés; mostrarla inmóvil, sin gesto que confirme culpabilidad. Negro.
+Sonido / montaje: Caída al silencio antes de acusación, golpe de cuerdas después. No agregar respuesta de Inés.
+
+
+
+
+                                                                                                CAPÍTULOS 02 • 10
+<PARSED TEXT FOR PAGE: 11 / 11>
+LABORATORIO DE NOVELAS VERTICALES CON IA / DOSSIER 02
+
+
+Entrega y control de calidad
+Estado del canon al cierre
+La última cosecha: Vera está viva; el intercambio explica la decisión de Amalia. Una fotografía indica que Celia
+estuvo antes bajo la campana. Pendiente: por qué no lo recuerda y cómo llegó a salir. No confirmar que la
+fotografía sea auténtica más allá de lo que los personajes ven.
+Obsoletos: La orden original incluía preservar memorias; AX-1 canceló esa parte. N-9 recibe una orden remota que
+no puede resistir por completo. Pendiente: quién controla su programación, cómo se borró la memoria de O-17 y si
+los modelos antiguos aún pueden salvarse.
+La ley de las bestias: Mateo encuentra a su padre vivo; Evaristo se ha negado a transferir las acciones y acusa a
+Inés. Pendiente: si Inés participó realmente, por qué ayudó a Mateo y cómo evitar la firma prevista para mañana.
+
+Lista de revisión antes de exportar
+   El capítulo comienza donde terminó el anterior; no introduce una recapitulación ni altera el vestuario
+    aprobado.
+   El primer plano contiene tensión visual y diálogo activo, incluso sin contexto previo.
+   Se paga la revelación anterior mediante acción visible, no solo mediante explicaciones; el nuevo cliffhanger no
+    contradice el canon.
+   Cada personaje conserva silueta, colores, accesorios, voz y orientación espacial. Los nuevos estados (Vera con
+    túnica, ojos rojos de N-9, Evaristo anciano) tienen referencias propias.
+   Los documentos, etiquetas y monitores se componen en edición. Evitar tipografía ilegible, deformaciones y
+    cambios de identidad.
+   Medir los tiempos con las voces finales. El montaje debe preservar pausas, reacción y claridad; exportar tres
+    archivos 9:16 sin marcas de agua.
+
+Registro de resultados
+Por novela y episodio: anotar duración real, plataforma, fecha, visualizaciones, retención inicial, tiempo medio,
+finalización, compartidos, comentarios, nuevos seguidores y solicitudes de capítulo 3. Comparar en ventanas
+equivalentes (24 h y 7 días). Si existe enlace entre capítulos, registrar tránsito al segundo episodio. Registrar
+también intentos por toma, costo, fallos y cambios realizados por el agente.
+
+Decisiones creativas y procedencia
+Base: Dossier de producción audiovisual de los tres pilotos, v1.0, 7 de diciembre de 2026, y guiones del proyecto.
+Los capítulos 2 son nuevas propuestas creativas: intercambio y fotografía de Celia; transferencia de memorias y
+orden remota; clínica, cesión y acusación contra Inés. Las referencias nuevas y los tiempos son indicaciones para
+producción, no resultados audiovisuales. No se presupone que los pilotos hayan sido publicados ni se incorporan
+métricas inexistentes.
+
+
+
+
+                                                                                                 CAPÍTULOS 02 • 11
